@@ -1,0 +1,271 @@
+/* ==========================================================
+   ACACIAHEART PRIDE — EDITORIAL LUXURY / TEONA-INSPIRED
+   Adapted for Lioden from the clean, image-led luxury feel
+   of the reference website. Original layout and content remain.
+   Times New Roman • Dark rose • Champagne • Warm ivory
+   The comment box is deliberately not targeted by this file.
+   ========================================================== */
+
+:root {
+  --ah-ink: #2A1A20;
+  --ah-wine: #4B202F;
+  --ah-rose: #805365;
+  --ah-dusty: #B58C91;
+  --ah-champagne: #C9AD82;
+  --ah-pale-gold: #E3D4B9;
+  --ah-ivory: #F7F2EA;
+  --ah-paper: #EFE7DC;
+  --ah-white: #FCFAF6;
+  --ah-muted: #796A68;
+  --ah-line: #D8C9BA;
+}
+
+/* PAGE — restrained, warm and spacious */
+body {
+  background: #2A1A20 !important;
+  color: var(--ah-ink) !important;
+  font-family: "Times New Roman", Times, serif !important;
+  line-height: 1.6;
+}
+
+.container.main {
+  max-width: 1280px !important;
+  margin: 28px auto !important;
+  padding: 18px !important;
+  background: var(--ah-ivory) !important;
+  border: 1px solid var(--ah-champagne) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 16px 44px rgba(0,0,0,.28) !important;
+}
+
+.col-md-9 { background: transparent !important; }
+
+/* TOP STRIP — like a luxury shop announcement bar */
+.topbar {
+  background: var(--ah-ink) !important;
+  color: var(--ah-pale-gold) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ah-champagne) !important;
+  letter-spacing: .5px;
+}
+.topbar a, .topbar a:visited { color: var(--ah-pale-gold) !important; }
+.topbar a:hover { color: #FFFFFF !important; }
+.badge {
+  background: var(--ah-rose) !important;
+  color: var(--ah-white) !important;
+  border-radius: 2px !important;
+}
+
+/* NAVIGATION — clean dark-wine band, no ornaments */
+.navbar {
+  background: var(--ah-wine) !important;
+  border: 0 !important;
+  border-top: 1px solid var(--ah-champagne) !important;
+  border-bottom: 1px solid var(--ah-champagne) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.navbar a, .navbar a:visited {
+  color: var(--ah-ivory) !important;
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: 15px;
+  letter-spacing: .7px;
+  text-transform: uppercase;
+}
+.navbar li a:hover, .navbar li a:focus {
+  background: var(--ah-rose) !important;
+  color: #FFFFFF !important;
+}
+.navbar-toggle {
+  background: var(--ah-rose) !important;
+  border: 1px solid var(--ah-champagne) !important;
+  border-radius: 2px !important;
+}
+.navbar-collapse { border: 0 !important; box-shadow: none !important; }
+
+/* BREADCRUMB */
+.breadcrumb {
+  background: var(--ah-paper) !important;
+  color: var(--ah-muted) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ah-line) !important;
+  border-radius: 0 !important;
+  padding: 10px 16px !important;
+}
+.breadcrumb a, .breadcrumb a:visited { color: var(--ah-wine) !important; }
+
+/* TYPOGRAPHY — editorial serif headings */
+h1, h2, h3, .h1, .h2, .h3 {
+  font-family: "Times New Roman", Times, serif !important;
+  font-weight: normal !important;
+  color: var(--ah-wine) !important;
+}
+h1, .h1 {
+  text-align: center !important;
+  font-size: 30px !important;
+  letter-spacing: 1.2px;
+  padding: 18px 10px 20px !important;
+  margin: 8px 0 22px !important;
+  border-bottom: 1px solid var(--ah-champagne) !important;
+}
+h2, .h2 {
+  font-size: 23px !important;
+  letter-spacing: .4px;
+  padding-bottom: 9px !important;
+  border-bottom: 1px solid var(--ah-line) !important;
+}
+h3, .h3 { font-size: 19px !important; }
+
+/* LINKS — understated wine colour */
+a:link, a:visited { color: var(--ah-wine) !important; }
+a:hover { color: var(--ah-rose) !important; text-decoration: underline; }
+
+/* PANELS — simple luxury cards, not ornate frames */
+.panel {
+  background: var(--ah-white) !important;
+  color: var(--ah-ink) !important;
+  border: 1px solid var(--ah-line) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 3px 12px rgba(42,26,32,.055) !important;
+  margin-bottom: 22px !important;
+}
+.panel-heading, .panel-title {
+  background: var(--ah-paper) !important;
+  color: var(--ah-wine) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ah-champagne) !important;
+  border-radius: 0 !important;
+  text-align: left !important;
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: 18px !important;
+  font-weight: normal !important;
+  letter-spacing: .5px;
+  padding: 13px 16px !important;
+}
+.panel-body { padding: 16px !important; }
+
+/* TABLES — warm paper and fine champagne dividers */
+.table {
+  background: var(--ah-white) !important;
+  border: 1px solid var(--ah-line) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+}
+.top, .bottom, th {
+  background: var(--ah-wine) !important;
+  color: var(--ah-ivory) !important;
+  border-color: var(--ah-champagne) !important;
+  font-weight: normal !important;
+  letter-spacing: .3px;
+}
+.table td {
+  color: var(--ah-ink) !important;
+  background: var(--ah-white) !important;
+  border-color: var(--ah-line) !important;
+}
+.table .left, .inner-table .left, div.left {
+  background: var(--ah-paper) !important;
+  color: var(--ah-wine) !important;
+  border-right: 1px solid var(--ah-line) !important;
+}
+.inner-table .right { background: var(--ah-white) !important; color: var(--ah-ink) !important; }
+.right_odd { background: #F1EAE1 !important; }
+
+/* LION FEATURES, CAVES AND MOUNDS */
+.feature, .featured-lion {
+  background: var(--ah-white) !important;
+  color: var(--ah-ink) !important;
+  border: 1px solid var(--ah-line) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 3px 12px rgba(42,26,32,.07) !important;
+}
+.cave-grid, .mound-grid {
+  background: var(--ah-paper) !important;
+  color: var(--ah-wine) !important;
+  border: 1px solid var(--ah-line) !important;
+  border-radius: 2px !important;
+  padding: 7px !important;
+  box-shadow: none !important;
+}
+.cave-grid:hover, .mound-grid:hover {
+  background: var(--ah-pale-gold) !important;
+  border-color: var(--ah-champagne) !important;
+}
+table#pride.table, table#pride.table a, table#pride.table a:visited {
+  color: var(--ah-wine) !important;
+}
+.xsmall { color: var(--ah-muted) !important; }
+
+/* PROGRESS BARS */
+.progress { background: var(--ah-paper) !important; border-radius: 2px !important; box-shadow: none !important; }
+.progress-bar { background: var(--ah-wine) !important; border-radius: 2px !important; }
+.progress-bar-warning { background: var(--ah-champagne) !important; }
+.progress-bar-danger { background: var(--ah-rose) !important; }
+.progress-bar-success { background: #78816A !important; }
+
+/* ALERTS */
+.alert {
+  background: var(--ah-paper) !important;
+  color: var(--ah-ink) !important;
+  border: 1px solid var(--ah-line) !important;
+  border-left: 3px solid var(--ah-champagne) !important;
+  border-radius: 2px !important;
+}
+
+/* CHAT — styled separately from the den comment area */
+.s-chat-message:nth-child(even) { background: var(--ah-white) !important; border: 0 !important; }
+.s-chat-message:nth-child(odd) { background: var(--ah-paper) !important; }
+.s-chat-message__pinned {
+  background: #E8DCCB !important;
+  color: var(--ah-ink) !important;
+  border: 1px solid var(--ah-champagne) !important;
+}
+.s-chat-message_timestamp { color: var(--ah-muted) !important; }
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+  background: #E8D9D7 !important;
+  border-left: 3px solid var(--ah-rose) !important;
+  color: var(--ah-ink) !important;
+}
+.s-chat-message.s-chat-message_mention a,
+.s-chat-message.s-chat-message_mention a:visited { color: var(--ah-wine) !important; }
+div#chatMessageContainer { border: 1px solid var(--ah-line) !important; }
+button#label_currentChannel, .s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher, button.channelSwitcher.active {
+  background: var(--ah-paper) !important;
+  color: var(--ah-wine) !important;
+  border: 1px solid var(--ah-line) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+#fra_chatContainer .channelMenu .channelSwitcher:hover { background: var(--ah-pale-gold) !important; }
+div#lblCharacterCounter { color: var(--ah-muted) !important; }
+
+/* LION IMAGE PRESENTATION */
+#lion_image img, table#player img {
+  border: 1px solid var(--ah-champagne) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 4px 14px rgba(42,26,32,.12) !important;
+}
+
+/* SCROLLBARS */
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: var(--ah-paper); }
+::-webkit-scrollbar-thumb { background: var(--ah-rose); border: 1px solid var(--ah-champagne); border-radius: 2px; }
+:root { scrollbar-color: var(--ah-rose) var(--ah-paper); scrollbar-width: thin; }
+
+/* OPTIONAL BACKGROUND IMAGE:
+   To use your own image, replace the body background above with:
+   background:
+     linear-gradient(rgba(42,26,32,.58), rgba(42,26,32,.58)),
+     url("PASTE-DIRECT-IMAGE-URL-HERE") center center / cover fixed;
+   Keep the .container.main background opaque so text stays readable.
+*/
+
+/* MOBILE */
+@media screen and (max-width: 600px) {
+  .container.main { margin: 0 auto !important; padding: 8px !important; border-radius: 0 !important; box-shadow: none !important; }
+  h1, .h1 { font-size: 25px !important; }
+  h2, .h2 { font-size: 21px !important; }
+  .panel { margin-bottom: 15px !important; }
+  .navbar li a { padding-top: 10px !important; padding-bottom: 10px !important; }
+}
