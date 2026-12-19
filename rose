@@ -1,0 +1,121 @@
+
+/* ==========================================
+   DARK CRIMSON ROSE
+   Black • Deep Red • Burgundy
+   ========================================== */
+
+body {
+    background-color: #090607 !important;
+    background-image:
+        linear-gradient(
+            rgba(8, 3, 5, 0.48),
+            rgba(8, 3, 5, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1611784599736-0ab934a3245a?auto=format&fit=crop&w=2000&q=85") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    font-family: "Times New Roman", Times, serif !important;
+    color: #e8d5d5 !important;
+}
+
+/* Main page background */
+#main,
+.container,
+#main .container {
+    background-color: rgba(15, 7, 10, 0.90) !important;
+}
+
+/* Navigation */
+.navbar,
+.navbar-default {
+    background: #16090e !important;
+    border-color: #641c2c !important;
+}
+
+.navbar a {
+    color: #d9a0a8 !important;
+}
+
+.navbar a:hover {
+    color: #ff536b !important;
+}
+
+/* Profile panels */
+.panel,
+.panel-default {
+    background-color: rgba(24, 10, 15, 0.94) !important;
+    border: 1px solid #682333 !important;
+    border-radius: 5px !important;
+}
+
+.panel-heading {
+    background: #38121e !important;
+    color: #edb7bd !important;
+    border-color: #76283a !important;
+}
+
+.panel-body {
+    color: #e8d5d5 !important;
+}
+
+/* Links */
+a {
+    color: #d65a70 !important;
+}
+
+a:hover {
+    color: #ff8495 !important;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    color: #d98b98 !important;
+    font-family: "Times New Roman", Times, serif !important;
+}
+
+/* Tables */
+.table {
+    background-color: rgba(20, 8, 12, 0.90) !important;
+    color: #ead9dc !important;
+}
+
+.table th {
+    background-color: #401522 !important;
+    color: #e9a6b0 !important;
+}
+
+.table td,
+.table th {
+    border-color: #59202e !important;
+}
+
+/* Buttons outside chat and comment areas */
+.btn-primary {
+    background-color: #721d32 !important;
+    border-color: #a43b50 !important;
+    color: #fff0f1 !important;
+}
+
+.btn-primary:hover {
+    background-color: #9b2943 !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #10070a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #702033;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a63850;
+}
