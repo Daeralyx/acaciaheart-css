@@ -21,16 +21,13 @@
 
 /* PAGE — dark rose photograph behind the den */
 body {
-  background:
-    linear-gradient(
-      rgba(25, 10, 17, 0.40),
-      rgba(25, 10, 17, 0.40)
-    ),
-    url("https://raw.githubusercontent.com/Daeralyx/acaciaheart-css/refs/heads/main/rose%20back.jfif")
-    center center / cover no-repeat fixed !important;
-  background-color: #2A1A20 !important;
-  color: var(--ah-ink) !important;
-  font-family: "Times New Roman", Times, serif !important;
+    background-image: url("PASTE_YOUR_ROSE_IMAGE_URL_HERE");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #160b10;
+font-family: "Times New Roman", Times, serif !important;
   line-height: 1.6;
 }
 
